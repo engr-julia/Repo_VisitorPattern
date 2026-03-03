@@ -10,7 +10,7 @@ Three telecommunication providers offer different mobile subscription plans. Ins
 
 ## 📌 UML Diagram
 
-![Visitor Design Pattern - Telco Promo System](telco-visitor-uml.png)
+![Chain of Responsibility UML](Visitor.JPG)
 
 ---
 
